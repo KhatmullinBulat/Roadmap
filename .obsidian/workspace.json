@@ -213,8 +213,9 @@
   },
   "active": "6da0cedab79c8a8a",
   "lastOpenFiles": [
-    "02 Knowledge/Frontend/JavaScript/3. Все о переменных/1. Объявления переменных.md",
+    "04 Career/01 JavaScript/Event Loop.md",
     "Алабуга вопросы.md",
+    "02 Knowledge/Frontend/JavaScript/3. Все о переменных/1. Объявления переменных.md",
     "04 Career/08 Vue/00 Vue — вопросы собеседований.md",
     "04 Career/08 Vue/09 Composition API.md",
     "04 Career/08 Vue/34 Авторизация в SSR.md",
@@ -238,7 +239,6 @@
     "04 Career/08 Vue/16 v-model vs prop emit.md",
     "04 Career/08 Vue/15 v-model в компоненте.md",
     "04 Career/08 Vue/14 Лишние обновления во Vue.md",
-    "04 Career/08 Vue/13 toRefs и деструктуризация.md",
     "04 Career/08 Vue",
     "04 Career/07 Сборка и инструменты",
     "04 Career/06 Тестирование",
