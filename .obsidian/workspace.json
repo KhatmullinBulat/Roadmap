@@ -11,10 +11,14 @@
             "id": "6da0cedab79c8a8a",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Алабуга вопросы.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Новая вкладка"
+              "title": "Алабуга вопросы"
             }
           }
         ]
@@ -76,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "ab53b2efc73f25d2",
@@ -188,7 +193,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 655.2734375
+    "width": 655.2734375,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -207,6 +213,8 @@
   },
   "active": "6da0cedab79c8a8a",
   "lastOpenFiles": [
+    "02 Knowledge/Frontend/JavaScript/3. Все о переменных/1. Объявления переменных.md",
+    "Алабуга вопросы.md",
     "04 Career/08 Vue/00 Vue — вопросы собеседований.md",
     "04 Career/08 Vue/09 Composition API.md",
     "04 Career/08 Vue/34 Авторизация в SSR.md",
@@ -231,8 +239,6 @@
     "04 Career/08 Vue/15 v-model в компоненте.md",
     "04 Career/08 Vue/14 Лишние обновления во Vue.md",
     "04 Career/08 Vue/13 toRefs и деструктуризация.md",
-    "04 Career/08 Vue/11 ref и reactive.md",
-    "04 Career/08 Vue/12 computed, watch и watchEffect.md",
     "04 Career/08 Vue",
     "04 Career/07 Сборка и инструменты",
     "04 Career/06 Тестирование",

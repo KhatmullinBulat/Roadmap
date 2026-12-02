@@ -202,15 +202,6 @@
     {
       "providerId": "6ec93e14-e14d-4240-a560-69475dd751bc",
       "info": {
-        "id": "opencode/glm-5.3-flash-free",
-        "displayName": "opencode/GLM-5.3-Flash Free"
-      },
-      "configuredModelId": "64d29d6b-000a-468f-b8b8-f7c12ba8dbec",
-      "configuredAt": 1793956654800
-    },
-    {
-      "providerId": "6ec93e14-e14d-4240-a560-69475dd751bc",
-      "info": {
         "id": "opencode/mimo-v2.6-flash-free",
         "displayName": "opencode/MiMo-V2.6-Flash Free"
       },
@@ -234,15 +225,6 @@
       },
       "configuredModelId": "932d96ee-4c58-46bd-ad3e-d52e88e51ca9",
       "configuredAt": 1793956654802
-    },
-    {
-      "providerId": "6ec93e14-e14d-4240-a560-69475dd751bc",
-      "info": {
-        "id": "opencode/beam-free",
-        "displayName": "opencode/Beam Free"
-      },
-      "configuredModelId": "b45fb9ba-5753-45d3-a86a-988d0d06e156",
-      "configuredAt": 1793956655307
     },
     {
       "providerId": "6ec93e14-e14d-4240-a560-69475dd751bc",
@@ -324,15 +306,6 @@
     {
       "providerId": "6ec93e14-e14d-4240-a560-69475dd751bc",
       "info": {
-        "id": "opencode/inkling-2-small-free",
-        "displayName": "opencode/Inkling 2 Small Free"
-      },
-      "configuredModelId": "0c0989dd-7fa8-4818-8957-11d0c58230a6",
-      "configuredAt": 1794061073283
-    },
-    {
-      "providerId": "6ec93e14-e14d-4240-a560-69475dd751bc",
-      "info": {
         "id": "opencode/hy4-flash-free",
         "displayName": "opencode/Hy4 flash Free"
       },
@@ -342,20 +315,20 @@
     {
       "providerId": "6ec93e14-e14d-4240-a560-69475dd751bc",
       "info": {
-        "id": "opencode/longcat-2.5-free",
-        "displayName": "opencode/LongCat 2.5 Free"
+        "id": "opencode/seaglass-alpha-free",
+        "displayName": "opencode/Seaglass Alpha Free"
       },
-      "configuredModelId": "7fee9c00-9d27-4859-8a42-2c363e543870",
-      "configuredAt": 1794818836299
+      "configuredModelId": "2eb7305d-6c3b-4398-8b84-3ea62a17a9cb",
+      "configuredAt": 1796212541839
     },
     {
       "providerId": "6ec93e14-e14d-4240-a560-69475dd751bc",
       "info": {
-        "id": "opencode/minimax-m3.1-flash-free",
-        "displayName": "opencode/MiniMax M3.1 Flash Free"
+        "id": "opencode/tidepool-alpha-free",
+        "displayName": "opencode/Tidepool Alpha Free"
       },
-      "configuredModelId": "7d4ae905-624b-4934-aba8-37ff0333151c",
-      "configuredAt": 1794818836299
+      "configuredModelId": "628bcb1a-ad01-4181-8f50-522ca0724ec4",
+      "configuredAt": 1796212541847
     }
   ],
   "backends": {
